@@ -1,0 +1,4 @@
+own-redis
+*.exe
+*.test
+
